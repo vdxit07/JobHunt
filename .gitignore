@@ -1,0 +1,46 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Personal candidate data
+profile.json
+resume.pdf
+
+# Runtime/output
+out/
+*.csv
+*.log
+*.tmp
+seen.json
+seen_backup_*.json
+
+# Local configuration
+config.yaml
+config.yaml.backup
+
+# Backups
+backup_*/
+*.backup
+
+# Local tooling
+.claude/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+"@ | Set-Content .gitignore

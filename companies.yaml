@@ -1,0 +1,53 @@
+# Boards to poll.
+#
+# One entry per company.
+#
+# ats:
+#   greenhouse | lever | ashby
+#
+# slug:
+#   Company's ATS board identifier.
+#
+# IMPORTANT:
+#   Only add a company when the ATS + slug has been verified.
+#   Do not assume that a company's domain name is its ATS slug.
+#
+# A bad board returns HTTP 404 but should not stop the entire run.
+#
+# Current list focuses on companies with SDET / QA Automation relevance.
+
+companies:
+
+  # --------------------------------------------------------------------------
+  # GREENHOUSE
+  # --------------------------------------------------------------------------
+
+  # Verified from your previous successful run
+  - {ats: greenhouse, slug: thoughtworks, name: Thoughtworks}
+  - {ats: greenhouse, slug: blackduck, name: Black Duck}
+
+
+  # --------------------------------------------------------------------------
+  # LEVER
+  # --------------------------------------------------------------------------
+
+  # Verified Lever board
+  # Current India SDET opportunities
+  - {ats: lever, slug: drivetrain, name: Drivetrain}
+
+  # Verified Lever board
+  # Current India SDET opportunities
+  - {ats: lever, slug: gohighlevel, name: HighLevel}
+
+
+  # --------------------------------------------------------------------------
+  # ASHBY
+  # --------------------------------------------------------------------------
+
+  # Verified Ashby board
+  # India SDET opportunity
+  - {ats: ashby, slug: savvymoney, name: SavvyMoney}
+
+  # Verified Ashby board
+  # India SDET opportunity
+  - {ats: ashby, slug: opendr, name: openDoctor}

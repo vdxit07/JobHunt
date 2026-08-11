@@ -1,0 +1,54 @@
+companies:
+
+  # High-priority product / technology companies
+  - {name: Stripe, slug: stripe}
+  - {name: Databricks, slug: databricks}
+  - {name: Cloudflare, slug: cloudflare}
+  - {name: Figma, slug: figma}
+  - {name: Dropbox, slug: dropbox}
+  - {name: Coinbase, slug: coinbase}
+  - {name: Reddit, slug: reddit}
+  - {name: OpenAI, slug: openai}
+  - {name: Ramp, slug: ramp}
+  - {name: Linear, slug: linear}
+  - {name: Vanta, slug: vanta}
+
+  # India product / SaaS
+  - {name: Freshworks, slug: freshworks}
+  - {name: BrowserStack, slug: browserstack}
+  - {name: Razorpay, slug: razorpay}
+  - {name: PhonePe, slug: phonepe}
+  - {name: Meesho, slug: meesho}
+  - {name: CRED, slug: cred}
+  - {name: Swiggy, slug: swiggy}
+  - {name: Postman, slug: postman}
+  - {name: Myntra, slug: myntra}
+  - {name: Groww, slug: groww}
+
+  # Enterprise / large engineering organizations
+  - {name: Salesforce, slug: salesforce}
+  - {name: ServiceNow, slug: servicenow}
+  - {name: Adobe, slug: adobe}
+  - {name: Cisco, slug: cisco}
+  - {name: NVIDIA, slug: nvidia}
+  - {name: Intuit, slug: intuit}
+  - {name: PayPal, slug: paypal}
+  - {name: DocuSign, slug: docusign}
+  - {name: SAP, slug: sap}
+  - {name: Atlassian, slug: atlassian}
+
+  # QA / SDET-oriented companies
+  - {name: Netomi, slug: netomi}
+  - {name: ION Group, slug: ion}
+  - {name: Level AI, slug: levelai}
+  - {name: Gradera, slug: gradera}
+  - {name: AKKO, slug: akko}
+  - {name: Cohere Health, slug: coherehealth}
+
+  # Existing verified companies
+  - {name: Thoughtworks, slug: thoughtworks}
+  - {name: Black Duck, slug: blackduck}
+  - {name: Drivetrain, slug: drivetrain}
+  - {name: HighLevel, slug: gohighlevel}
+  - {name: SavvyMoney, slug: savvymoney}
+  - {name: openDoctor, slug: opendr}
